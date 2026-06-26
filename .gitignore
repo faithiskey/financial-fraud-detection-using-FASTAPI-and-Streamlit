@@ -1,5 +1,10 @@
+.venv/
 venv/
 __pycache__/
 *.pyc
+
+uploads/
+
+.env
+
 .ipynb_checkpoints/
-.DS_Store
